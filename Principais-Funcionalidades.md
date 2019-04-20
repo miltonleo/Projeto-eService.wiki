@@ -1,0 +1,1 @@
+Apresentar o comportamento externo do sistema, descrevendo também outros fatores gerais do projeto.
