@@ -1,0 +1,1 @@
+O objetivo do projeto é identificar os modelos de caso de uso e classe de domínio descrevendo os componentes do sistema e como eles se comportam.
